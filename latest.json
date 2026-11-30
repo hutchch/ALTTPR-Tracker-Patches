@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "base": "1.1.22",
+  "also": [
+    "1.1.22.1127",
+    "1.1.22.1128"
+  ],
+  "target": "1.1.22.1",
+  "notes": "28 Nov Release",
+  "url": "https://raw.githubusercontent.com/hutchch/ALTTPR-Tracker-Patches/main/v1.1.22.1-patch.trkpatch",
+  "sha256": "88c43c6925b0bb839a02fd122ab6e4905cb9a93cc18a75b4fb08b88b674e6be4",
+  "sig": "NI2mEi4LHX+slqFP8WPKwjYgYdKriVkHGLKKKdVrp3OOqPr6/HD9QHoaCy8u2TliidYRLKMK0NVP719vQLROAw=="
+}
